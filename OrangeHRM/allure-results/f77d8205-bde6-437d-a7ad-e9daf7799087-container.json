@@ -1,0 +1,1 @@
+{"uuid":"f77d8205-bde6-437d-a7ad-e9daf7799087","name":"BaseTest.openURL","children":["c6e1dd5b-a140-44d4-a50f-211449790440"],"description":"","befores":[{"name":"openURL","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1759525265734,"stop":1759525266214}],"afters":[],"start":1759525265734,"stop":1759525266214}

@@ -1,0 +1,5 @@
+Pages\LoginPage.class
+Pages\PIMPage.class
+Pages\AdminPage.class
+Pages\DashboardPage.class
+Pages\ReportsPage.class
